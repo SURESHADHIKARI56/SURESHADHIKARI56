@@ -1,16 +1,57 @@
 ## Hi there 👋
+Hi, I'm Suresh Adhikari 👋
 
-<!--
-**SURESHADHIKARI56/SURESHADHIKARI56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science | Python | Java | Mathematics
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development, artificial intelligence, machine learning, and technical problem-solving.
+
+About Me
+
+- 🎓 Background in Mathematics, Computer Science and Statistics
+- 🐍 Python - Intermediate
+- ☕ Java - Intermediate
+- 💻 Interested in software and web development
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🌐 Experience in website development and e-commerce operations
+
+Technical Skills
+
+- Python
+- Java
+- C
+- Git and GitHub
+- Visual Studio Code
+- YOLOv8 and CNN concepts
+
+Academic Project
+
+Farma Help
+
+Intelligent Plant and Animal Disease Diagnosis System
+
+- Explores YOLOv8 for object detection.
+- Uses CNN concepts for image classification.
+- Applies AI concepts to agricultural disease diagnosis.
+
+Experience
+
+Highland Yak Chew | Remote
+
+- Website development and maintenance.
+- Technical support for e-commerce operations.
+
+Career Interests
+
+- AI Training
+- Programming
+- Mathematics and Statistics
+- Machine Learning
+- Software Development
+
+Contact
+
+📧 adhikarisuresh02756@gmail.com
+
+🔗 "GitHub Profile" (https://github.com/SURESHADHIKARI56)
